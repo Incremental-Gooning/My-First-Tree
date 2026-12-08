@@ -27,7 +27,9 @@ addLayer("t", {
     layerShown(){return true},
     upgrades: {
         11: {
-
+            title: "Thanks for playing my mod!",
+            description: "As thanks, take this: one point per second!",
+            cost: new deciman(1),
         },
     },
 })
